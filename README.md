@@ -8,11 +8,11 @@
 
 <br/><br/>
 
-<a href="mailto:contato.isaacmangelli@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=c1121f" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/isaac-mangelli-silva-3765ab35a/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=c1121f" alt="LinkedIn" /></a>
-<a href="https://IsaacMSilva.itch.io"><img src="https://img.shields.io/badge/itch.io-0d1117?style=for-the-badge&logo=itchdotio&logoColor=c1121f" alt="itch.io" /></a>
-<a href="https://discord.com/users/mangelli2806_42871"><img src="https://img.shields.io/badge/Discord-0d1117?style=for-the-badge&logo=discord&logoColor=c1121f" alt="Discord" /></a>
-<a href="https://orcid.org/0009-0003-0677-5042"><img src="https://img.shields.io/badge/ORCID-0d1117?style=for-the-badge&logo=orcid&logoColor=c1121f" alt="ORCID" /></a>
+<a href="mailto:contato.isaacmangelli@gmail.com"><img src="assets/badge-email.svg" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/isaac-mangelli-silva-3765ab35a/"><img src="assets/badge-linkedin.svg" alt="LinkedIn" /></a>
+<a href="https://IsaacMSilva.itch.io"><img src="assets/badge-itch.svg" alt="itch.io" /></a>
+<a href="https://discord.com/users/mangelli2806_42871"><img src="assets/badge-discord.svg" alt="Discord" /></a>
+<a href="https://orcid.org/0009-0003-0677-5042"><img src="assets/badge-orcid.svg" alt="ORCID" /></a>
 
 </div>
 

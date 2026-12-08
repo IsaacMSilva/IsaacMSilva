@@ -90,11 +90,11 @@ Template de portfólio bilíngue (PT/EN) sem dependências: console interativo, 
 <td width="50%" valign="top">
 
 ### 📊 nexora
-Plataforma de análise de dados: envie um CSV, veja o perfil de cada coluna, monte consultas visuais sem SQL e organize os resultados em dashboards. Tem um robô guia, o Nex, que apresenta cada tela na primeira visita.
+Plataforma de análise de dados: envie uma planilha do Excel ou um CSV, veja o perfil de cada coluna, monte consultas visuais sem SQL e organize os resultados em dashboards. Tem um robô guia, o Nex, que apresenta cada tela na primeira visita.
 
-`React` `TypeScript` `Node.js` `Express` `SQLite` `Docker`
+`React` `TypeScript` `Node.js` `Express` `PostgreSQL` `Vercel`
 
-[**→ repositório**](https://github.com/IsaacMSilva/nexora)
+[**→ repositório**](https://github.com/IsaacMSilva/nexora) · [**→ ver online**](https://nexora-six-gules.vercel.app)
 
 </td>
 </tr>

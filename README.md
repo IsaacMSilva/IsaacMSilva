@@ -89,9 +89,23 @@ Template de portfólio bilíngue (PT/EN) sem dependências: console interativo, 
 </td>
 <td width="50%" valign="top">
 
+### 📊 nexora
+Plataforma de análise de dados: envie um CSV, veja o perfil de cada coluna, monte consultas visuais sem SQL e organize os resultados em dashboards. Tem um robô guia, o Nex, que apresenta cada tela na primeira visita.
+
+`React` `TypeScript` `Node.js` `Express` `SQLite` `Docker`
+
+[**→ repositório**](https://github.com/IsaacMSilva/nexora)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🚧 Em construção
 Novos projetos full stack estão sendo publicados aos poucos. Esta seção é atualizada a cada lançamento.
 
+</td>
+<td width="50%" valign="top">
 </td>
 </tr>
 </table>

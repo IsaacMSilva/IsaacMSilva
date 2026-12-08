@@ -101,11 +101,19 @@ Plataforma de análise de dados: envie uma planilha do Excel ou um CSV, veja o p
 <tr>
 <td width="50%" valign="top">
 
-### 🚧 Em construção
-Novos projetos full stack estão sendo publicados aos poucos. Esta seção é atualizada a cada lançamento.
+### 💰 capitalflow
+Simulador financeiro com carteira de investimentos fictícia: compara CDB, LCI/LCA, Tesouro Selic e poupança com as taxas de hoje do Banco Central e negocia ações da B3 com R$ 100 mil de mentira e cotações reais. A capivara Capi apresenta cada tela.
+
+`React` `TypeScript` `Node.js` `Express` `PostgreSQL` `Vercel`
+
+[**→ repositório**](https://github.com/IsaacMSilva/capitalflow) · [**→ ver online**](https://capitalflow-mu.vercel.app)
 
 </td>
 <td width="50%" valign="top">
+
+### 🚧 Em construção
+Novos projetos full stack estão sendo publicados aos poucos. Esta seção é atualizada a cada lançamento.
+
 </td>
 </tr>
 </table>

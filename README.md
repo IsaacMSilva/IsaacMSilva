@@ -111,9 +111,23 @@ Simulador financeiro com carteira de investimentos fictícia: compara CDB, LCI/L
 </td>
 <td width="50%" valign="top">
 
+### 📑 neuraldesk
+Workspace de IA para conversar com o Claude sobre os seus próprios documentos (PDF, texto, CSV). Cada resposta cita os trechos usados em notas na margem, para conferir de onde veio cada informação. Tem busca full-text, biblioteca de prompts e painel de uso e custo.
+
+`Next.js` `TypeScript` `PostgreSQL` `Drizzle` `Claude API` `Vercel`
+
+[**→ repositório**](https://github.com/IsaacMSilva/neuraldesk) · [**→ ver online**](https://neuraldesk-jet.vercel.app)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🚧 Em construção
 Novos projetos full stack estão sendo publicados aos poucos. Esta seção é atualizada a cada lançamento.
 
+</td>
+<td width="50%" valign="top">
 </td>
 </tr>
 </table>

@@ -123,11 +123,19 @@ Workspace de IA para conversar com o Claude sobre os seus próprios documentos (
 <tr>
 <td width="50%" valign="top">
 
-### 🚧 Em construção
-Novos projetos full stack estão sendo publicados aos poucos. Esta seção é atualizada a cada lançamento.
+### 🏷️ stockpilot
+Estoque e vendas para lojas pequenas: caixa com leitor de código de barras e cupom ao vivo, estoque como livro-razão que não pode ser alterado, pedidos de compra com sugestão de reposição, etiquetas de prateleira com código de barras e relatórios com curva ABC.
+
+`SvelteKit` `Svelte 5` `TypeScript` `PostgreSQL` `Drizzle` `Vercel`
+
+[**→ repositório**](https://github.com/IsaacMSilva/stockpilot) · [**→ ver online**](https://stockpilot-xi-plum.vercel.app)
 
 </td>
 <td width="50%" valign="top">
+
+### 🚧 Em construção
+Novos projetos full stack estão sendo publicados aos poucos. Esta seção é atualizada a cada lançamento.
+
 </td>
 </tr>
 </table>
